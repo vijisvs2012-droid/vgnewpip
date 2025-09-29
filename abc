@@ -1,0 +1,9 @@
+- name: Test HTML files
+  run: |
+    echo "Checking if HTML files exist..."
+    if ls *.html 1> /dev/null 2>&1; then
+      echo "✅ HTML files found!"
+    else
+      echo "❌ No HTML files found!"
+      exit 1
+    fi
